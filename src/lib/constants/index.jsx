@@ -1,0 +1,92 @@
+import {
+  HiOutlineViewGrid,
+  HiOutlineCube,
+  HiOutlineShoppingCart,
+  HiOutlineUsers,
+  HiOutlineDocumentText,
+  HiOutlineAnnotation,
+  HiOutlineQuestionMarkCircle,
+  HiOutlineCog,
+  HiOutlineLogout,
+  HiOutlineClipboardList,
+  HiOutlineChartBar
+} from 'react-icons/hi'
+
+export const DASHBOARD_SIDEBAR_LINKS = [
+  {
+    key: 'dashboard',
+    label: 'Dashboard',
+    path: '/',
+    icon: <HiOutlineViewGrid />
+  },
+  {
+    key: 'products',
+    label: 'Products',
+    path: '/products',
+    icon: <HiOutlineCube />
+  },
+  {
+    key: 'orders',
+    label: 'Orders',
+    path: '/orders',
+    icon: <HiOutlineShoppingCart />
+  },
+  {
+    key: 'customers',
+    label: 'Customers',
+    path: '/customers',
+    icon: <HiOutlineUsers />
+  },
+  {
+    key: 'transactions',
+    label: 'Transactions',
+    path: '/transactions',
+    icon: <HiOutlineDocumentText />
+  },
+  {
+    key: 'messages',
+    label: 'Messages',
+    path: '/messages',
+    icon: <HiOutlineAnnotation />
+  },
+  {
+    key: 'ecommerce',
+    label: 'E-commerce',
+    path: '/ecommerce',
+    icon: <HiOutlineShoppingCart />
+  },
+  {
+    key: 'inventory',
+    label: 'Inventory',
+    path: '/inventory',
+    icon: <HiOutlineClipboardList />
+  },
+  {
+    key: 'reports',
+    label: 'Reports',
+    path: '/reports',
+    icon: <HiOutlineChartBar />
+  }
+]
+
+export const DASHBOARD_SIDEBAR_BOTTOM_LINKS = [
+  {
+    key: 'settings',
+    label: 'Settings',
+    path: '/settings',
+    icon: <HiOutlineCog />
+  },
+  {
+    key: 'support',
+    label: 'Help & Support',
+    path: '/support',
+    icon: <HiOutlineQuestionMarkCircle />
+  },
+  {
+    key: 'logout',
+    label: "Logout",
+    path: '/logout',
+    icon: <HiOutlineLogout />
+  }
+
+]
